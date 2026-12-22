@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "basedOn": "blue",
+  "home": "map",
+  "settings": "drawer",
+  "menu": "bottom",
+  "tones": {
+    "Blue20": "#ebeff6",
+    "Blue50": "#87b0ff",
+    "Blue100": "#6598ff",
+    "Blue200": "#0f41b0",
+    "Blue280": "#07308b",
+    "Blue290": "#04287b",
+    "Blue300": "#042572",
+    "Blue330": "#031e5f",
+    "Blue400": "#01134b",
+    "Blue500": "#010c30",
+    "Green100": "#a7c5ff"
+  },
+  "colors": {
+    "windowBackground": "#0f41b0",
+    "navigationBar": "#042572",
+    "progressBar": "#6598ff"
+  }
+}
