@@ -4,8 +4,8 @@
     <VhAppName>Blue Fox VPN</VhAppName>
     <VhAppPackageTitle>BlueFoxVPN</VhAppPackageTitle>
     <Company>Blue Fox LLC</Company>
-    <Version>1.0.6</Version>
-    <VpnHoodVersion>9.1.906-builder.4</VpnHoodVersion>
+    <Version>1.0.7</Version>
+    <VpnHoodVersion>9.1.906-builder.5</VpnHoodVersion>
     <VhAppBrandingDir>$(MSBuildThisFileDirectory)branding</VhAppBrandingDir>
   </PropertyGroup>
 </Project>
