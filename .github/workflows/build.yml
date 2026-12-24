@@ -13,7 +13,8 @@ permissions:
 
 jobs:
   build:
-    uses: vpnhood-builds/build-app/.github/workflows/build.yml@main
+    # one commit, which was tried with this service: whoever could change a branch there could reach the keys of every app
+    uses: vpnhood-builds/build-app/.github/workflows/build.yml@ce38194a7d2b80dd78f3e83e991858ff928133b0
     with:
       version: ${{ inputs.version }}
       targets: ${{ inputs.targets }}
