@@ -6,7 +6,7 @@ title: "Conditions d'utilisation et Politique de confidentialité"
 
 - Tant que le VPN est activé, votre trafic transite par les serveurs exploités par {companyName}.
 - Pour se connecter, l'application envoie à ces serveurs l'accès qu'elle utilise, un identifiant client, l'identifiant et la version de l'application, votre système d'exploitation et la dernière évaluation que vous avez donnée dans l'application, le cas échéant. Comme tout serveur auquel vous vous connectez, ils voient aussi votre adresse IP.
-- ⁨We keep your IP address and the times you connect for 30 days, to find faults and to stop abuse.⁩
+- ⁨For 30 days we keep your IP address and the times you connect, to find faults and to stop abuse.⁩
 - Les serveurs ne connaissent l'application que par son identifiant client. L'application n'envoie jamais votre nom, votre adresse e-mail ni vos contacts.
 - Vous êtes responsable de ce que vous envoyez via le VPN et ne devez pas l'utiliser pour enfreindre la loi, ni pour attaquer, spammer ou nuire à autrui.
 

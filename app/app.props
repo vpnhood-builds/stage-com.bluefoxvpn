@@ -4,8 +4,8 @@
     <VhAppName>Blue Fox VPN</VhAppName>
     <VhAppPackageTitle>BlueFoxVPN</VhAppPackageTitle>
     <Company>Blue Fox Ltd</Company>
-    <Version>1.0.14</Version>
-    <VpnHoodVersion>9.1.909-builder.1</VpnHoodVersion>
+    <Version>1.0.15</Version>
+    <VpnHoodVersion>9.1.909</VpnHoodVersion>
     <BuilderUpdateFolderUrl>https://files-stage.solidplaza.com/2f508691e58d42db94a5b802c6f3167c/</BuilderUpdateFolderUrl>
     <VhAppBrandingDir>$(MSBuildThisFileDirectory)branding</VhAppBrandingDir>
   </PropertyGroup>

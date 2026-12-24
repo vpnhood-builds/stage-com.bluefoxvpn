@@ -6,7 +6,7 @@ title: "Términos de uso y Política de privacidad"
 
 - Mientras la VPN está activada, tu tráfico pasa por los servidores de {companyName}.
 - Para conectarse, la aplicación envía a esos servidores el acceso que utiliza, un ID de cliente, el ID y la versión de la aplicación, tu sistema operativo y la última valoración que diste en la aplicación, si la hay. Como cualquier servidor al que te conectes, también ven tu dirección IP.
-- ⁨We keep your IP address and the times you connect for 30 days, to find faults and to stop abuse.⁩
+- ⁨For 30 days we keep your IP address and the times you connect, to find faults and to stop abuse.⁩
 - Los servidores conocen la aplicación únicamente por su ID de cliente. La aplicación nunca envía tu nombre, tu dirección de correo electrónico ni tus contactos.
 - Eres responsable de lo que envías a través de la VPN y no debes usarla para infringir la ley ni para atacar, enviar spam o perjudicar a otros.
 
